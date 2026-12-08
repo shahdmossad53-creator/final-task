@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #1f2937;
+  line-height: 1.8;
+  transition: background-color 0.35s ease;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #ffffff;
+  padding: 3rem 0 2.5rem;
+  text-align: center;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+}
+
+.student-info {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: 2.1rem;
+  margin-bottom: 0.6rem;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  opacity: 0.92;
+  max-width: 650px;
+  margin: 0 auto 1.5rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.btn {
+  border: none;
+  padding: 0.65rem 1.25rem;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.btn-primary {
+  background-color: #ffffff;
+  color: #1e3a8a;
+}
+
+.btn-secondary {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+}
+
+.welcome-box {
+  display: none;
+  margin: 1.2rem auto 0;
+  max-width: 650px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 0.85rem 1.2rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.welcome-box.show {
+  display: block;
+}
+
+main.container {
+  padding: 2rem 0 3rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e5e7eb;
+}
+
+.card h2 {
+  color: #1e3a8a;
+  font-size: 1.4rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid #dbeafe;
+}
+
+.card p {
+  margin-bottom: 0.85rem;
+}
+
+.example-box {
+  background: #eff6ff;
+  border-right: 4px solid #2563eb;
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  margin-top: 0.8rem;
+  color: #1e3a8a;
+}
+
+.ideas-list,
+.refs-list {
+  padding-right: 1.3rem;
+}
+
+.ideas-list li,
+.refs-list li {
+  margin-bottom: 0.65rem;
+}
+
+.footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1.25rem 0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.65rem;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+  }
