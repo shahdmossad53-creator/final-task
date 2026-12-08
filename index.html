@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>البرمجة في عصر الذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <p class="student-info">إعداد الطالبة: شهد مسعد اسماعيل رزق | الرقم الجامعي: 2603189</p>
+      <h1>البرمجة في عصر الذكاء الاصطناعي</h1>
+      <p class="subtitle">كيف تحوّل الذكاء الاصطناعي من أداة مساعدة إلى شريك داعم للمبرمجين والمبتدئين</p>
+
+      <div class="actions">
+        <button id="welcomeBtn" type="button" class="btn btn-primary">رسالة ترحيب</button>
+        <button id="themeBtn" type="button" class="btn btn-secondary">تغيير لون الخلفية</button>
+        <button id="toggleIdeasBtn" type="button" class="btn btn-outline">إخفاء / إظهار أهم الأفكار</button>
+      </div>
+
+      <div id="welcomeBox" class="welcome-box" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>المقدمة</h2>
+      <p>
+        البرمجة بحر من المعلومات لا نهاية له، وفي وقتنا الحالي لم يعد الذكاء الاصطناعي مجرد أداة مساعدة فقط، بل أصبح مساندًا حقيقيًا للمبتدئين والمطورين.
+      </p>
+      <p>
+        في الماضي كان تعلم البرمجة معقدًا جدًا، فالمبتدئون كانوا يقضون ساعات طويلة أمام كود واحد لوجود خطأ برمجي مجهول أو حتى لمجرد فاصلة منقوطة مفقودة. أما اليوم، وبفضل التكنولوجيا والذكاء الاصطناعي وتحديدًا نماذج مثل ChatGPT، أصبح مساعدًا شخصيًا للمبرمجين وخاصة المبتدئين، وخبيرًا برمجيًا متاحًا طوال الوقت لشرح الأكواد وتبسيط المفاهيم المعقدة ومراجعتها.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>دور الذكاء الاصطناعي ومثال عملي</h2>
+      <p>
+        الذكاء الاصطناعي هو التقنية التي تساعد الكمبيوتر والبرامج على تنفيذ المهام وتحليل المعلومات وحل المشكلات، كما تساعد المبرمج في بناء البرامج والتطبيقات وتطويرها، سواء في كتابة كود أو إضافة خصائص ذكية للتطبيق نفسه. والذكاء الاصطناعي (مثل ChatGPT) لا يلغي العقل البشري، بل يساعده في التعلم والتخطيط.
+      </p>
+      <blockquote class="example-box">
+        <strong>مثال بسيط:</strong> يستعين المبرمج المبتدئ بالذكاء الاصطناعي في تخطيط وتصميم موقع إلكتروني وتحديد خطوات تنفيذه، وفهم لغات البرمجة واكتشاف الأخطاء، بينما يظل المبرمج هو صاحب القرار الذي يفكر ويختار الحل الأنسب ويتحقق من صحته، مما يطور مهارته دون أن يلغي دوره.
+      </blockquote>
+    </section>
+
+    <section id="ideasSection" class="card">
+      <h2>أهم أفكار الذكاء الاصطناعي للمطورين</h2>
+      <ul class="ideas-list">
+        <li>
+          <strong>تعلم الآلة (Machine Learning):</strong> مثل تطبيق يتعلم من عمليات الشراء السابقة ليقترح منتجات مناسبة للمستخدم.
+        </li>
+        <li>
+          <strong>معالجة اللغة الطبيعية (NLP):</strong> تساعد البرامج على فهم اللغة البشرية والتعامل مع النصوص والكلام.
+        </li>
+        <li>
+          <strong>أدوات الذكاء الاصطناعي لكتابة الكود:</strong> تساعد المطورين على اقتراح الأكواد وشرحها واكتشاف أخطائها.
+        </li>
+        <li>
+          <strong>اكتشاف الأخطاء البرمجية:</strong> تساعد المبرمج في تحديد الأخطاء داخل الكود وتصحيحها بشكل أسرع.
+        </li>
+        <li>
+          <strong>شرح الأكواد وتبسيطها:</strong> تساعد المبرمج المبتدئ على فهم الأكواد الصعبة وتعلم لغات البرمجة بطريقة أسهل.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>المراجع والمصادر</h2>
+      <ul class="refs-list">
+        <li>Google</li>
+        <li>Gemini</li>
+        <li>كتاب هياكل البيانات</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>تم إعداد هذا العمل بواسطة: شهد مسعد اسماعيل رزق — الرقم الجامعي: 2603189</p>
+    </div>
+  </footer>
+
+  <script>
+    const welcomeBtn = document.getElementById("welcomeBtn");
+    const welcomeBox = document.getElementById("welcomeBox");
+    const themeBtn = document.getElementById("themeBtn");
+    const toggleIdeasBtn = document.getElementById("toggleIdeasBtn");
+    const ideasSection = document.getElementById("ideasSection");
+
+    let colorIndex = 0;
+    const bgThemes = [
+      { bg: "#f4f7fb", name: "الأزرق الفاتح الهادئ" },
+      { bg: "#eef7f2", name: "الأخضر النعناعي المريح" },
+      { bg: "#fbf6ee", name: "الرملي الدافئ" }
+    ];
+
+    welcomeBtn.addEventListener("click", () => {
+      welcomeBox.textContent =
+        "أهلًا بك في صفحة البحث: البرمجة في عصر الذكاء الاصطناعي — إعداد: شهد مسعد اسماعيل رزق.";
+      welcomeBox.classList.add("show");
+    });
+
+    themeBtn.addEventListener("click", () => {
+      colorIndex = (colorIndex + 1) % bgThemes.length;
+      document.body.style.backgroundColor = bgThemes[colorIndex].bg;
+      welcomeBox.textContent = "تم تغيير لون الخلفية إلى: " + bgThemes[colorIndex].name;
+      welcomeBox.classList.add("show");
+    });
+
+    toggleIdeasBtn.addEventListener("click", () => {
+      const isHidden = ideasSection.style.display === "none";
+      ideasSection.style.display = isHidden ? "block" : "none";
+    });
+  </script>
+
+</body>
+</html>
